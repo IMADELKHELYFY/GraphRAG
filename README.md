@@ -14,6 +14,8 @@ GraphRAG doesn't just store text; it builds a structured **network** (Knowledge 
 *   **Strengths:** Excellent at answering complex questions that require synthesizing information from multiple sources. It understands the "bigger picture."
 *   **Weaknesses:** More complex to set up and requires more computational power to build the graph.
 
+![GraphRAG Process Diagram](GraphRAG.png)
+
 ## Summary of Differences
 | Feature | Simple RAG | GraphRAG |
 | :--- | :--- | :--- |
